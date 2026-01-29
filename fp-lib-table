@@ -1,0 +1,7 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PN7161A1HN")(type "KiCad")(uri "${KIPRJMOD}/lib/PN7161A1HN")(options "")(descr ""))
+  (lib (name "ST25R3911B-AQFT")(type "KiCad")(uri "${KIPRJMOD}/lib/ST25R3911B-AQFT")(options "")(descr ""))
+  (lib (name "NFC-ANT")(type "KiCad")(uri "${KIPRJMOD}/lib/NFC-ANT")(options "")(descr ""))
+  (lib (name "jlclib")(type "KiCad")(uri "${KIPRJMOD}/jlclib.pretty")(options "")(descr ""))
+)

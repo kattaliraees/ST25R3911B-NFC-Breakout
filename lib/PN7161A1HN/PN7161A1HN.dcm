@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PN7161A1HN
+D RFID Reader IC 13.56MHz FeliCa, ISO 14443, ISO 15693, MIFARE, NFC I2C 1.65V ~ 1.95V, 3V ~ 3.6V 40-VFQFN Exposed Pad
+K
+F https://www.nxp.com/docs/en/data-sheet/PN7160_PN7161.pdf
+$ENDCMP
+#
+#End Doc Library

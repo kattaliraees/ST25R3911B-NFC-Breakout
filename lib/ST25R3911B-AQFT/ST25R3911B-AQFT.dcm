@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ST25R3911B-AQFT
+D STMICROELECTRONICS - ST25R3911B-AQFT - RFID READER, 13.56MHZ, QFN-32
+K
+F https://www.st.com/resource/en/datasheet/st25r3911b.pdf
+$ENDCMP
+#
+#End Doc Library
